@@ -1,0 +1,10 @@
+transformers==4.57.3
+tokenizers==0.22.2
+torch>=2.6
+pandas>=2.2,<3
+numpy>=1.26
+scikit-learn>=1.5,<1.9
+matplotlib>=3.8
+requests>=2.31
+safetensors>=0.5
+streamlit==1.51.0
